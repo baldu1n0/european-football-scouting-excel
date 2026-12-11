@@ -31,3 +31,6 @@ The objective of this project is to separate sustainable chance creation from sh
 • Analytical_Report.md — Detailed analytical findings, methodology, and scouting recommendations
 • Project_1A_Football_Scouting.xlsx — Complete Excel workbook with formulas, Pivot Tables, and interactive slicers
 • Dashboard_Preview.png — High-resolution export of the final dashboard
+
+
+Note: This project uses a realistic synthetic scouting dataset modeled on European top-flight benchmarks to demonstrate end-to-end data cleaning, relational modeling, and dashboard design.
